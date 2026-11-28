@@ -1,6 +1,6 @@
 ## About me
 
-Hi, I’m Junhan Jeon. I studied Statistics at Jeonbuk National University, with minors in Mathematics and AI & Big Data.
+Hi, I’m Junhan Jeon. I studied Statistics at Jeonbuk National University. (minor : Mathematics)
 
 I previously interned at the Generative Intelligence Lab at Korea University.
 
