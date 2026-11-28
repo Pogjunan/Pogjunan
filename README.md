@@ -1,27 +1,96 @@
 ## About me
 
-Hi, I’m Junhan Jeon. I studied statistics at Jeonbuk National University, with minors in mathematics and AI & Big Data. I’m interested in how machine learning models use observations to make predictions, and what happens when the conditions they learned from change.
+Hi, I’m Junhan Jeon. I studied Statistics at Jeonbuk National University, with minors in Mathematics and AI & Big Data.
 
-I came to these questions through weather forecasting. When I read a paper, I like to figure out why the authors made a particular choice, write a small implementation, and see what changes when I try something different. That’s also why I started [diffusionPack](https://github.com/Pogjunan/diffusionPack).
+I previously interned at the Generative Intelligence Lab at Korea University.
 
+My interest in generative modeling began with my work on satellite-based predictive models, which was published in IEEE GRSL. I went on to work on conditional diffusion for solar irradiance forecasting.
+
+Beyond application, I am deeply motivated to explore the intersection of stochastic processes and generative models. I want to understand why a model works and what changes when the data it sees is different. I’d like to keep studying the math behind these methods while working on problems with real data.
 ## Research interests
 
-- **Conditional generative modeling.** I’m curious about which parts of an observed history a model needs to make a useful forecast. For example, when clouds move quickly through one part of a satellite image and the rest stays stable, how should the model use the same sequence of past images in those two areas?
-- **Domain adaptation and robust prediction.** I want to understand what a model can reuse when it moves to a different site, machine, or operating condition. I’m especially interested in how to tell which relationships still hold when only a few labeled examples are available from the new setting.
-- **Multimodal learning for industrial AI.** I’m interested in what cameras and sensor readings can tell us together. A camera might show a visible defect, while sensor history might reveal what changed before it appeared. I’d like to learn when combining those signals helps and when one is enough.
+- Generative and predictive model architecture design
+- Diffusion models (conditional diffusion, score-based modeling)
+- Probabilistic modeling
 
 ## Current focus
 
-I’m using [diffusionPack](https://github.com/Pogjunan/diffusionPack) to work through DDPM, DDIM, and conditional diffusion in PyTorch. The part I enjoy most is tracing a sampling equation into code and using a small experiment to see what the equation predicts. Forecasting is one reason I keep coming back to these models: it gives me a concrete way to ask what a model can infer from the information available at prediction time.
+- DDPM / DDIM sampling
+- Satellite-based spatiotemporal forecasting
+
+▶ [diffusionPack](https://github.com/Pogjunan/diffusionPack) : my PyTorch project for working through diffusion papers and trying out the sampling equations in code.
+
+- Lately I’ve also been reading about manufacturing AI (visual inspection, equipment monitoring, ...). I’m curious what happens when a model has to work with a different machine or under different operating conditions.
+
+
+
+## Publications
+
+H. Kim, **J. Jeon**, J. Wie, J. Yeom, and G. Kim, “[Spatiotemporal Attention With Conditional Feature Modulation for Satellite-Based Solar Irradiance Prediction](https://doi.org/10.1109/LGRS.2025.3647285),” IEEE Geoscience and Remote Sensing Letters, vol. 23, Art. no. 1000605, 2026.
+
+
+
+## Tech Stack
+Python · PyTorch · TensorFlow · Linux · Git · JupyterLab · R 
+
+
+**GPU / Server:** 
+
+Used : A100 · L40S (multi-GPU) · H200 — remote Linux server (PuTTY/SSH)
+
 
 ## Background
 
-Probability and linear algebra help me read model derivations and make sense of implementation choices. I like to test my understanding by working out a small example before moving on to a full experiment, especially when two methods look similar on paper but behave differently in code.
+- Statistics
+- Mathematical statistics
+- Real analysis
+- Bayesian statistics (basic)
 
-## Long-term interests
+## Foundations I want to study further during my M.S.
 
-I’d like to learn how AI models fit into real systems, especially in smart factories and, longer term, smart farming. For a visual inspection or equipment monitoring tool, I’m curious about what happens after a prediction: who acts on it, what a false alarm costs, and how to tell when the model needs to be updated. Those questions are part of what draws me to applied AI and automation.
+- Probabilistic modeling
+- Measure theory
+
+
+## Main research direction I want to study during my M.S.
+
+- I want to keep studying generative models and probabilistic ML. I’m also interested in using those ideas, or simpler methods when they fit, for prediction and inspection when operating conditions change.
+- Multimodal learning (e.g. images + sensor data)
+
+
+
+## Long term Research Interests
+
+- Domain adaptation (transfer learning , Meta learning , ... ) : I learned by Prof. Kwang-su Kim at class. (basic)
+- Bayesian neural networks ( Uncertainty-aware , Reasoning ) : I learned by Prof. Kwang-su Kim at class. (basic)
+
+
+- Reinforcement learning ( RL , IRL ) :
+
+▶cs188-fa24 (UC Berkeley Course) https://github.com/Pogjunan/PacmanGithub_finish
+
+▶ DxMI implementation  ("Maximum Entropy Inverse Reinforcement Learning of Diffusion Models with Energy-Based Models" , NeurIPS 2024)
+
+
+
 
 ## Contact
 
 - Email: jjh15063@gmail.com
+- GitHub: https://github.com/Pogjunan
+
+
+
+
+
+
+
+
+
+
+
+
+## Camp
+
+- 함수해석학 입문캠프 (2026.01) 
+https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa
