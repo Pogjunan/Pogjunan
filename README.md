@@ -1,93 +1,19 @@
-## About me
+# Junhan Jeon
 
-Hi, I’m Junhan Jeon, an undergraduate researcher in Statistics at Jeonbuk National University.
+I studied Statistics at Jeonbuk National University, with minors in Mathematics and AI & Big Data. My research has focused on forecasting solar irradiance from satellite imagery and correcting wind speed forecasts from numerical weather models. I enjoy turning ideas from papers into code and designing experiments that show where a model works and where it fails.
 
-Currently, I am interning at the Generative Intelligence Lab at Korea University, where I am exploring the application of conditional diffusion models to solar irradiance forecasting. My interest in generative modeling began with my work on satellite-based predictive models, which was recently accepted for publication in IEEE GRSL.
+I’m now exploring how to bring that approach to manufacturing and automation, especially visual inspection and equipment monitoring under changing operating conditions. I’m interested in how camera and sensor data can help models stay useful when production conditions change.
 
-Beyond application, I am deeply motivated to explore the intersection of stochastic processes and generative models. My long-term research goal is to develop more robust predictive frameworks by integrating Bayesian perspectives into probabilistic machine learning. I am eager to pursue graduate studies to bridge the gap between my current empirical research and the rigorous theoretical foundations necessary to tackle complex, real-world stochastic problems.
-## Research interests
+## Selected projects
 
-- Generative and predictive model architecture design
-- Diffusion model
-- Bayesian statistics and probabilistic modeling
+- **[diffusionPack](https://github.com/Pogjunan/diffusionPack)**: A PyTorch package for studying and implementing diffusion models. It includes examples for image generation, restoration, and spatiotemporal forecasting, with DDPM and DDIM sampling for the basic models. [DDIM implementation](https://github.com/Pogjunan/diffusionPack/blob/main/diffusionpack/ddim.py) · [Solar forecasting example](https://github.com/Pogjunan/diffusionPack/blob/main/README.md#3-solar-irradiance-forecasting-ddim-50)
+- **SM-Diff**: First-author research on conditional diffusion for solar irradiance forecasting. I used recent changes in observed irradiance to adapt the noise schedule across the forecast map, then implemented and evaluated the approach.
+- **WRF wind speed correction**: I implemented and evaluated a residual correction model using XGBoost and a graph convolutional network, with separate tests on held-out stations and later time periods.
 
-## Current focus
+## Publication
 
-- DDPM / DDIM sampling
-- Satellite-based spatiotemporal forecasting
+H. Kim, **J. Jeon**, J. Wie, J. Yeom, and G. Kim. [Spatiotemporal Attention With Conditional Feature Modulation for Satellite-Based Solar Irradiance Prediction](https://doi.org/10.1109/LGRS.2025.3647285). *IEEE Geoscience and Remote Sensing Letters*, vol. 23, Art. no. 1000605, 2026.
 
-
-
-## Publications
-
-. Kim, **J. Jeon**, J. Wie, J. Yeom, and G. Kim, “Spatiotemporal Attention with Conditional Feature Modula-
-tion for Satellite-Based Solar Irradiance Prediction,” IEEE Geoscience and Remote Sensing Letters, accepted
-for publication, Dec. 2025.
-
-
-
-## Tech Stack
-Python · PyTorch · TensorFlow · Linux · Git · JupyterLab · R 
-
-
-**GPU / Server:** 
-
-Used : A100 · L40S (multi-GPU) · H200 — remote Linux server (PuTTY/SSH)
-Now Using : L40S (multi-GPU) · H200  — remote Linux server (PuTTY/SSH)
-
-
-## Background
-
-- Statistics
-- Mathematical statistics
-- Real analysis
-- Bayesian statistics (basic)
-
-## Foundations I want to complete during my M.S.
-
-- Probabilistic modeling
-- Measure theory
-
-
-## Main research direction I want to study during my M.S.
-
-- Bayesian statistics / Probabilistic ML 
-- Multimodal learning
-
-
-
-## Long term Research Interests
-
-- Domain adaptation (transfer learning , Meta learning , ... ) : I learned by Prof. Kwang-su Kim at class. (basic)
-- Bayesian neural networks ( Uncertainty-aware , Reasoning ) : I learned by Prof. Kwang-su Kim at class. (basic)
-
-
-- Reinforcement learning ( RL , IRL ) :
-
-▶cs188-fa24 (UC Berkeley Course) https://github.com/Pogjunan/PacmanGithub_finish
-
-▶ DxMI implementation  ("Maximum Entropy Inverse Reinforcement Learning of Diffusion Models with Energy-Based Models" , NeurIPS 2024)
-
-
-
-
-## Contact
+**Tools:** Python · PyTorch · R · Git · Linux
 
 - Email: jjh15063@gmail.com
-- GitHub: https://github.com/Pogjunan
-
-
-
-
-
-
-
-
-
-
-
-
-## Camp
-
-- [서울대학교 수학교육과] 제3회 함수해석학 입문캠프 (2026.01) 
-https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa
