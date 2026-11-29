@@ -29,9 +29,15 @@ I want to develop models for practical problems. Recently, I have become interes
 
 ## Publications
 
+### Journal
+
 H. Kim, **J. Jeon**, J. Wie, J. Yeom, and G. Kim, “[Spatiotemporal Attention With Conditional Feature Modulation for Satellite-Based Solar Irradiance Prediction](https://doi.org/10.1109/LGRS.2025.3647285),” IEEE Geoscience and Remote Sensing Letters, vol. 23, Art. no. 1000605, 2026.
 
+**J. Jeon**, S. Kang, H. Kim, J. Yeom, and G. Kim, “Spatially-adapted Diffusion Models for Solar Irradiance Prediction,” submitted to *IEEE Geoscience and Remote Sensing Letters* on Nov. 19, 2026.
 
+### Domestic Conference
+
+H. Kim, **J. Jeon**, J. Kim, and G. Kim, “WRF Wind Speed Residual Correction Using a Cascade Model Combining XGBoost and GCN,” submitted to the 15th Joint Conference of Korean Artificial Intelligence Association (JKAIA 2026), poster track, on Nov. 1, 2026.
 
 ## Tech Stack
 Python · PyTorch · TensorFlow · Linux · Git · JupyterLab · R 
