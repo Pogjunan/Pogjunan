@@ -1,6 +1,7 @@
 ## About me
 
-Hi, I’m Junhan Jeon. I completed my bachelor’s degree in Statistics at Jeonbuk National University, with minors in Mathematics and AI & Big Data.
+I’m Junhan Jeon. 
+I completed my bachelor’s degree in Statistics at Jeonbuk National University. (minors in Mathematics)
 
 I have worked on conditional diffusion for satellite-based solar irradiance forecasting. While working on this, I became interested in how models use the information given to them. Even in the same satellite image, some areas change quickly while others stay relatively stable. How should a model use past observations in these different situations?
 
