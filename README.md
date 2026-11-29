@@ -3,9 +3,11 @@
 I’m Junhan Jeon.
 I completed my bachelor’s degree in Statistics at Jeonbuk National University (minor in Mathematics).
 
-I am interested in mathematics, diffusion models, and drifting models.
+My main interests are generative and predictive modeling. I am particularly interested in understanding the mathematical principles behind models and using this understanding to design new models or improve existing ones.
 
-I have worked on diffusion-based prediction, with solar irradiance forecasting as one application. Studying how diffusion models work has helped me with model design, training, and implementation.
+I have studied linear algebra and probability for machine learning. I am also interested in stochastic processes and their applications to generative models.
+
+I have mainly studied diffusion models and recently started exploring drifting models. I have worked on diffusion-based prediction, with solar irradiance forecasting as an application.
 
 I want to develop models for practical problems. Recently, I have become interested in smart farming and smart factories.
 
