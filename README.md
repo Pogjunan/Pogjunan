@@ -103,10 +103,10 @@ Have used : A100 · L40S (multi-GPU) · H200 — remote Linux servers (PuTTY/SSH
 
 ## Camp
 
-- 서울대(주관) 함수해석학 입문캠프 (2026.01) 
+- 서울대 함수해석학 입문캠프 (2026.01) 
 https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa
 
 ## Internship
 
 - Research Intern, Generative Intelligence Lab, Korea University — June 2026 (one month)  
-  고려대 컴퓨터공학과 Generative Intelligence Lab (GILab)에서 2026년 6월 한 달간 인턴을 했습니다.
+-  고려대 컴퓨터공학과 Generative Intelligence Lab (GILab)에서 2026년 6월1일-6월30일 인턴
