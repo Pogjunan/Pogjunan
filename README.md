@@ -1,22 +1,26 @@
 ## About me
 
-Hi, I’m Junhan Jeon. I studied Statistics at Jeonbuk National University. (minor : Mathematics)
+Hi, I’m Junhan Jeon. I completed my bachelor’s degree in Statistics at Jeonbuk National University, with minors in Mathematics and AI & Big Data.
 
-My interest in generative modeling began with my work on satellite-based predictive models. I got curious about how a model can use past observations to generate possible futures, and that got me into conditional diffusion.
+I have worked on conditional diffusion for satellite-based solar irradiance forecasting. While working on this, I became interested in how models use the information given to them. Even in the same satellite image, some areas change quickly while others stay relatively stable. How should a model use past observations in these different situations?
 
 Beyond application, I am interested in the connection between stochastic processes and generative models. I want to know why the equations are set up the way they are, what they do in code, and what I could change if the model doesn’t work the way I expected.
+
 ## Research interests
 
-- Generative and predictive model design. I want to understand existing methods well enough to try my own changes, whether that means changing the architecture or how the model learns.
-- Conditional generation, diffusion, score-based modeling. What should a model do with the information we give it? I’m interested in that question beyond forecasting or image generation alone.
-- Probabilistic modeling and the math behind it
+- Generative and predictive model architecture design
+- Conditional generation / Diffusion / Score-based modeling
+- Bayesian statistics and probabilistic modeling
 
 ## Current focus
 
 - DDPM / DDIM sampling
+- Conditional diffusion and score-based modeling
 - Satellite-based spatiotemporal forecasting
 
-▶ [diffusionPack](https://github.com/Pogjunan/diffusionPack) : my PyTorch project for working through diffusion papers and trying out the sampling equations in code.
+▶ [diffusionPack](https://github.com/Pogjunan/diffusionPack)
+
+I’m developing this personal PyTorch project to check my understanding of the equations in diffusion papers through code and experiments. I also want to build baselines I can reuse in later experiments — generation, restoration, and forecasting.
 
 - Lately I’ve also been reading about manufacturing AI and domain adaptation. What happens when an inspection model goes from one machine to another, or when the same machine runs under different conditions? I’d like to see what changes in the data before deciding what to change in the model.
 
@@ -34,7 +38,7 @@ Python · PyTorch · TensorFlow · Linux · Git · JupyterLab · R
 
 **GPU / Server:** 
 
-Used : A100 · L40S (multi-GPU) · H200 — remote Linux server (PuTTY/SSH)
+Have used : A100 · L40S (multi-GPU) · H200 — remote Linux servers (PuTTY/SSH)
 
 
 ## Background
@@ -102,4 +106,4 @@ https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa
 
 ## Internship
 
-- Research Intern, Generative Intelligence Lab, Korea University (June 2026, one month)
+- Research Intern, Generative Intelligence Lab, Korea University — June 2026 (one month)
