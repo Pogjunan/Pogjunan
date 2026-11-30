@@ -1,112 +1,52 @@
 ## About me
 
-I’m Junhan Jeon.
-I completed my bachelor’s degree in Statistics at Jeonbuk National University (minor in Mathematics).
+Hi, I'm Junhan Jeon. I graduated from Jeonbuk National University with a bachelor's degree in Statistics and minors in Mathematics and Big Data AI.
 
-My main interests are generative and predictive modeling. I am particularly interested in understanding the mathematical principles behind models and using this understanding to design new models or improve existing ones.
+I enjoy understanding the mathematical principles behind machine learning models and using them to design or improve models. As a statistics major, I became interested in the probabilistic foundations of diffusion models, particularly the role of Bayes' rule in DDPMs. During my undergraduate studies, I focused on understanding and implementing diffusion models. I developed and evaluated a conditional diffusion model using DDIM sampling for solar irradiance prediction and submitted the resulting paper as first author to *IEEE Geoscience and Remote Sensing Letters*.
 
-I have studied linear algebra and probability for machine learning. I am also interested in stochastic processes and their applications to generative models.
+I want to keep studying the principles behind AI models and develop models for practical problems. I would also like to learn more about smart factories and smart farms and explore how AI can be used in these systems.
 
-I have mainly studied diffusion models and recently started exploring drifting models. I have worked on diffusion-based prediction, with solar irradiance forecasting as an application.
+## Research background and interests
 
-I want to develop models for practical problems. Recently, I have become interested in smart farming and smart factories.
+**Research background**
+- Generative modeling: Diffusion models, score-based models, and conditional generation
+- Mathematical foundations: Linear algebra, statistics, and real analysis
+- AI for Science
 
-## Research interests
-
-- Generative and predictive model architecture design
-- Diffusion / Score-based modeling / Drifting models
-- Mathematics / Probabilistic modeling
-
-## Current focus
-
-- DDPM / DDIM sampling
+**Topics I want to explore**
 - Drifting models
-- Model implementation and baseline experiments
+- Stochastic processes, Bayesian statistics, and measure theory
+- Multimodal learning
+- Industrial AI
 
-▶ [diffusionPack](https://github.com/Pogjunan/diffusionPack) : my PyTorch project for implementing papers and building reusable baselines (generation, restoration, prediction).
+## Projects and learning
 
-
+- [diffusionPack](https://github.com/Pogjunan/diffusionPack) — A PyTorch project for paper implementations and reusable diffusion baselines for generation, restoration, and prediction.
+- [CS188 Pacman projects](https://github.com/Pogjunan/PacmanGithub_finish) — Practice projects based on UC Berkeley's CS188 course materials.
 
 ## Publications
 
 ### Journal
 
-H. Kim, **J. Jeon**, J. Wie, J. Yeom, and G. Kim, “[Spatiotemporal Attention With Conditional Feature Modulation for Satellite-Based Solar Irradiance Prediction](https://doi.org/10.1109/LGRS.2025.3647285),” IEEE Geoscience and Remote Sensing Letters, vol. 23, Art. no. 1000605, 2026.
+\* = JCR Q1 journal
 
-**J. Jeon**, S. Kang, H. Kim, J. Yeom, and G. Kim, “Spatially-adapted Diffusion Models for Solar Irradiance Prediction,” submitted to *IEEE Geoscience and Remote Sensing Letters* on Nov. 19, 2026.
+- **Published:** Hanwool Kim, **Junhan Jeon**, Jieun Wie, Jongmin Yeom, and Gwangsu Kim, “Spatiotemporal Attention With Conditional Feature Modulation for Satellite-Based Solar Irradiance Prediction,” *IEEE Geoscience and Remote Sensing Letters*<sup>&#42;</sup>, vol. 23, Art. no. 1000605, 2026. DOI: [10.1109/LGRS.2025.3647285](https://doi.org/10.1109/LGRS.2025.3647285).
+- **Submitted:** **Junhan Jeon**, Shinsung Kang, Hanwool Kim, Jongmin Yeom, and Gwangsu Kim, “Spatially-adapted Diffusion Models for Solar Irradiance Prediction,” submitted to *IEEE Geoscience and Remote Sensing Letters*<sup>&#42;</sup> on Nov. 19, 2026.
 
 ### Domestic Conference
 
-H. Kim, **J. Jeon**, J. Kim, and G. Kim, “WRF Wind Speed Residual Correction Using a Cascade Model Combining XGBoost and GCN,” submitted to the 15th Joint Conference of Korean Artificial Intelligence Association (JKAIA 2026), poster track, on Nov. 1, 2026.
+- Hyeonmin Kim, **Junhan Jeon**, Jinyoung Kim, and Gwangsu Kim, “WRF Wind Speed Residual Correction Using a Cascade Model Combining XGBoost and GCN,” *The 15th Joint Conference of Korean Artificial Intelligence Association* (JKAIA2026), 2026 (poster).
 
-## Tech Stack
-Python · PyTorch · TensorFlow · Linux · Git · JupyterLab · R 
+## Research experience and academic activities
 
+- **Research Intern**, Generative Intelligence Lab, Korea University — June 2026
+- [Introductory Functional Analysis Camp](https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa), Seoul National University — January 2026
 
-**GPU / Server:** 
+## Tools
 
-Have used : A100 · L40S (multi-GPU) · H200 — remote Linux servers (PuTTY/SSH)
-
-
-## Background
-
-- Statistics
-- Mathematical statistics
-- Real analysis
-- Bayesian statistics (basic)
-
-## Foundations I want to study further during my M.S.
-
-- Probabilistic modeling / Bayesian statistics
-- Stochastic processes
-- Measure theory
-
-
-## Main research direction I want to study during my M.S.
-
-- Model design, implementation, and experiments for practical problems
-- Smart farming / Smart factories
-- Multimodal learning (images + sensor data)
-
-
-
-## Long term Research Interests
-
-- Domain adaptation (transfer learning , Meta learning , ... ) : I learned by Prof. Kwang-su Kim at class. (basic)
-- Bayesian neural networks ( Uncertainty-aware , Reasoning ) : I learned by Prof. Kwang-su Kim at class. (basic)
-
-
-- Reinforcement learning ( RL , IRL ) :
-
-▶cs188-fa24 (UC Berkeley Course) https://github.com/Pogjunan/PacmanGithub_finish
-
-▶ DxMI implementation  ("Maximum Entropy Inverse Reinforcement Learning of Diffusion Models with Energy-Based Models" , NeurIPS 2024)
-
-
-
+Python · PyTorch · TensorFlow · R · Git · Linux · JupyterLab
 
 ## Contact
 
 - Email: jjh15063@gmail.com
-- GitHub: https://github.com/Pogjunan
-
-
-
-
-
-
-
-
-
-
-
-
-## Camp
-
-- 서울대 함수해석학 입문캠프 (2026.01) 
-https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa
-
-## Internship
-
-- Research Intern, Generative Intelligence Lab, Korea University — June 2026 (one month)  
--  고려대 컴퓨터공학과 Generative Intelligence Lab (GILab)에서 2026년 6월1일-6월30일 인턴
+- GitHub: [Pogjunan](https://github.com/Pogjunan)
