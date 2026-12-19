@@ -1,17 +1,19 @@
 ## About me
 
-Hi, I'm Junhan Jeon. I graduated from Jeonbuk National University with a bachelor's degree in Statistics and minors in Mathematics and Big Data AI.
+I'm Junhan Jeon. I earned my B.S. in Statistics from Jeonbuk National University, with minors in Mathematics and Big Data AI.
 
-I enjoy understanding the mathematical principles behind machine learning models and using them to design or improve models. As a statistics major, I became interested in the probabilistic foundations of diffusion models, particularly the role of Bayes' rule in DDPMs. During my undergraduate studies, I focused on understanding and implementing diffusion models. I developed and evaluated a conditional diffusion model using DDIM sampling for solar irradiance prediction and submitted the resulting paper as first author to *IEEE Geoscience and Remote Sensing Letters*.
+My main research interests are generative modeling, sampling methods, and their applications in science and engineering.
 
-I want to keep studying the principles behind AI models and develop models for practical problems. I would also like to learn more about smart factories and smart farms and explore how AI can be used in these systems.
+I also have a growing interest in industrial AI. In particular, I'd like to explore how AI and robotics can support decision-making, reduce manual work, and improve productivity in smart factories and on smart farms.
+
+I enjoy studying the mathematical and statistical foundations of machine learning. I believe that deepening this understanding while applying AI across different fields will broaden my perspective and help me approach problems in new ways.
 
 ## Research background and interests
 
 **Research background**
-- Generative modeling: Diffusion models, score-based models, and conditional generation
+- Generative modeling: Diffusion models, score-based models, conditional generation, and DDIM sampling
 - Mathematical foundations: Linear algebra, statistics, and real analysis
-- AI for Science
+- AI for Science: Satellite-based solar irradiance prediction and correction of wind speed estimates from the WRF model
 
 **Topics I want to explore**
 - Drifting models
@@ -19,10 +21,11 @@ I want to keep studying the principles behind AI models and develop models for p
 - Multimodal learning
 - Industrial AI
 
-## Projects and learning
+## Projects and independent study
 
-- [diffusionPack](https://github.com/Pogjunan/diffusionPack) — A PyTorch project for paper implementations and reusable diffusion baselines for generation, restoration, and prediction.
-- [CS188 Pacman projects](https://github.com/Pogjunan/PacmanGithub_finish) — Practice projects based on UC Berkeley's CS188 course materials.
+- [diffusionPack](https://github.com/Pogjunan/diffusionPack) — A PyTorch package with DDPM and DDIM sampling for image generation, restoration, and spatiotemporal forecasting.
+- [Drifting models](https://github.com/Pogjunan/diffusionPack/blob/main/diffusionpack/drifting/README_STUDY_KR.md) — Study notes and a small [PyTorch experiment](https://github.com/Pogjunan/diffusionPack/blob/main/diffusionpack/drifting/implementation/toy.py) on learning a 2D checkerboard distribution.
+- [CS 188 Pac-Man projects](https://inst.eecs.berkeley.edu/~cs188/fa26/projects/) — Independent study of search and multi-agent decision-making using UC Berkeley's course materials.
 
 ## Publications
 
@@ -39,8 +42,9 @@ I want to keep studying the principles behind AI models and develop models for p
 
 ## Research experience and academic activities
 
-- **Research Intern**, Generative Intelligence Lab, Korea University — June 2026
-- [Introductory Functional Analysis Camp](https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa), Seoul National University — January 2026
+- **Undergraduate Researcher**, Department of Statistics, Jeonbuk National University — March 2024–August 2026
+- **Part-time Research Intern**, [Generative Intelligence Lab](https://www.gi.korea.ac.kr/), Korea University — June 2026
+- [Introductory Functional Analysis Camp](https://sites.google.com/site/sanggyunyoun/links/2026-winter-camp-for-fa) (participants recruited by Seoul National University’s Department of Mathematics Education) — January 5–9, 2026
 
 ## Tools
 
