@@ -23,8 +23,7 @@ I enjoy studying the mathematical and statistical foundations of machine learnin
 
 ## Projects and independent study
 
-- [diffusionPack](https://github.com/Pogjunan/diffusionPack) — A PyTorch package with DDPM and DDIM sampling for image generation, restoration, and spatiotemporal forecasting.
-- [Drifting models](https://github.com/Pogjunan/diffusionPack/blob/main/diffusionpack/drifting/README_STUDY_KR.md) — Study notes and a small [PyTorch experiment](https://github.com/Pogjunan/diffusionPack/blob/main/diffusionpack/drifting/implementation/toy.py) on learning a 2D checkerboard distribution.
+- [diffusionPack](https://github.com/Pogjunan/diffusionPack) — A PyTorch package with DDPM and DDIM sampling for image generation, restoration, and spatiotemporal forecasting. It also includes a basic implementation of Drifting Models.
 - [CS 188 Pac-Man projects](https://inst.eecs.berkeley.edu/~cs188/fa26/projects/) — Independent study of search and multi-agent decision-making using UC Berkeley's course materials.
 
 ## Publications
