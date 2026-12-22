@@ -13,7 +13,7 @@ I enjoy studying the mathematical and statistical foundations of machine learnin
 **Research background**
 - Generative modeling: Diffusion models, score-based models, conditional generation 
 - Mathematical foundations: Linear algebra, statistics
-- AI for Science: Satellite-based solar irradiance prediction and correction of wind speed estimates from the WRF model
+- AI for Science
 
 **Topics I want to explore**
 - Drifting models
@@ -24,7 +24,7 @@ I enjoy studying the mathematical and statistical foundations of machine learnin
 ## Projects and independent study
 
 - [diffusionPack](https://github.com/Pogjunan/diffusionPack) — A PyTorch package with DDPM and DDIM sampling for image generation, restoration, and spatiotemporal forecasting. It also includes a basic implementation of Drifting Models.
-- [CS 188 Pac-Man projects](https://inst.eecs.berkeley.edu/~cs188/fa26/projects/) — Independent study of search and multi-agent decision-making using UC Berkeley's course materials.
+- [CS 188 Pac-Man projects](https://inst.eecs.berkeley.edu/~cs188/fa26/projects/) — Independent study of search and multi-agent decision-making using UC Berkeley's course materials in 2024.
 
 ## Publications
 
