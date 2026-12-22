@@ -12,7 +12,7 @@ I enjoy studying the mathematical and statistical foundations of machine learnin
 
 **Research background**
 - Generative modeling: Diffusion models, score-based models, conditional generation 
-- Mathematical foundations: Linear algebra, statistics, and real analysis
+- Mathematical foundations: Linear algebra, statistics
 - AI for Science: Satellite-based solar irradiance prediction and correction of wind speed estimates from the WRF model
 
 **Topics I want to explore**
