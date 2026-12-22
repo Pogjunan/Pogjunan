@@ -33,8 +33,7 @@ I enjoy studying the mathematical and statistical foundations of machine learnin
 \* = JCR Q1 journal
 
 - **Published:** Hanwool Kim, **Junhan Jeon**, Jieun Wie, Jongmin Yeom, and Gwangsu Kim, “Spatiotemporal Attention With Conditional Feature Modulation for Satellite-Based Solar Irradiance Prediction,” *IEEE Geoscience and Remote Sensing Letters*<sup>&#42;</sup>, vol. 23, Art. no. 1000605, 2026. DOI: [10.1109/LGRS.2025.3647285](https://doi.org/10.1109/LGRS.2025.3647285).
-- **Submitted:** **Junhan Jeon**, Shinsung Kang, Hanwool Kim, Jongmin Yeom, and Gwangsu Kim, “Spatially-adapted Diffusion Models for Solar Irradiance Prediction,” submitted to *IEEE Geoscience and Remote Sensing Letters*<sup>&#42;</sup> on Nov. 19, 2026.
-
+- **Submitted:** Double Blind
 ### Domestic Conference
 
 - Hyeonmin Kim, **Junhan Jeon**, Jinyoung Kim, and Gwangsu Kim, “WRF Wind Speed Residual Correction Using a Cascade Model Combining XGBoost and GCN,” *The 15th Joint Conference of Korean Artificial Intelligence Association* (JKAIA2026), 2026 (poster).
