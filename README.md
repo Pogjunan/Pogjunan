@@ -4,13 +4,13 @@ I'm Junhan Jeon. I earned my B.S. in Statistics from Jeonbuk National University
 
 My main research interests are generative modeling, sampling methods, and their applications in science and engineering.
 
-I also have a growing interest in industrial AI. In particular, I'd like to explore how AI and robotics can support decision-making, reduce manual work, and improve productivity in smart factories.
+I enjoy studying the mathematical and statistical foundations of machine learning. I believe that applying what I learn across different fields will broaden my perspective and help me approach problems in new ways.
 
-I enjoy studying the mathematical and statistical foundations of machine learning. I believe that deepening this understanding while applying AI across different fields will broaden my perspective and help me approach problems in new ways.
+I also have a growing interest in industrial AI. In particular, I'd like to explore how AI and robotics can support decision-making, reduce manual work, and improve productivity in smart factories.
 
 Fortunately, I will be joining the [Industrial Intelligence Lab](https://ii.korea.ac.kr/) at Korea University (고려대학교) as a research intern in January 2027.
 
-I look forward to studying physical AI and AI for manufacturing. I want to learn how to identify where AI can be applied through data analysis, design model architectures, and build the infrastructure for deployment.
+I look forward to studying physical AI and AI for manufacturing. I'd like to learn how to analyze production data, identify where AI can be useful, and design models for practical applications.
 
 ## Research background and interests
 
