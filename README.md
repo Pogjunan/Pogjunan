@@ -8,6 +8,10 @@ I also have a growing interest in industrial AI. In particular, I'd like to expl
 
 I enjoy studying the mathematical and statistical foundations of machine learning. I believe that deepening this understanding while applying AI across different fields will broaden my perspective and help me approach problems in new ways.
 
+Fortunately, I will be joining the [Industrial Intelligence Lab](https://ii.korea.ac.kr/) at Korea University (고려대학교) as a research intern in January 2027.
+
+I look forward to studying physical AI and AI for manufacturing. I want to learn how to identify where AI can be applied through data analysis, design model architectures, and build the infrastructure for deployment.
+
 ## Research background and interests
 
 **Research background**
